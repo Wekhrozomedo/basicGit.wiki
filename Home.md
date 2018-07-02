@@ -136,4 +136,4 @@ git reset --hard origin/master</pre></td>
     </tr>
    </tbody>
   </table>
-<div>For more <a href="https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html">here</a>`
+<div>For more <a href="https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html">here</a></div>`
